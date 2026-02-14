@@ -1,0 +1,1070 @@
+.home-page {
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  width: 100%;
+}
+
+.home-page .div {
+  background-color: #ffffff;
+  overflow: hidden;
+  width: 1895px;
+  height: 3979px;
+  position: relative;
+}
+
+.home-page .div-2 {
+  position: absolute;
+  width: 1897px;
+  height: 74px;
+  top: 0;
+  left: 0;
+}
+
+.home-page .overlap-group {
+  position: relative;
+  width: 1895px;
+  height: 74px;
+  background-color: #ffffff;
+  box-shadow: 0px 4px 50px #00000040;
+}
+
+.home-page .text-wrapper {
+  position: absolute;
+  top: 15px;
+  left: 111px;
+  font-family: "Open Sans-BoldItalic", Helvetica;
+  font-weight: 700;
+  font-style: italic;
+  color: #135142;
+  font-size: 32px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.home-page .group {
+  position: absolute;
+  width: 262px;
+  height: 25px;
+  top: 26px;
+  left: 1526px;
+}
+
+.home-page .text-wrapper-2 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  font-family: "Sans Serif Collection-Regular", Helvetica;
+  font-weight: 400;
+  color: #595959;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: 25px;
+  white-space: nowrap;
+}
+
+.home-page .text-wrapper-3 {
+  position: absolute;
+  top: 0;
+  left: 92px;
+  font-family: "Sans Serif Collection-Regular", Helvetica;
+  font-weight: 400;
+  color: #595959;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: 25px;
+  white-space: nowrap;
+}
+
+.home-page .text-wrapper-4 {
+  position: absolute;
+  top: 0;
+  left: 169px;
+  font-family: "Sans Serif Collection-Regular", Helvetica;
+  font-weight: 400;
+  color: #595959;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: 25px;
+  white-space: nowrap;
+}
+
+.home-page .overlap {
+  position: absolute;
+  width: 764px;
+  height: 503px;
+  top: 210px;
+  left: 1010px;
+  background-image: url(./img/TIMESYNC-1.png);
+  background-size: cover;
+  background-position: 50% 50%;
+}
+
+.home-page .TIMESYNC {
+  position: absolute;
+  width: 764px;
+  height: 503px;
+  top: 0;
+  left: 0;
+  object-fit: cover;
+}
+
+.home-page .text-wrapper-5 {
+  position: absolute;
+  top: 1043px;
+  left: 759px;
+  font-family: "Segoe UI-Bold", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 48px;
+  letter-spacing: 0;
+  line-height: 70px;
+  white-space: nowrap;
+}
+
+.home-page .text-wrapper-6 {
+  position: absolute;
+  top: 2098px;
+  left: 750px;
+  font-family: "Segoe UI-Bold", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 48px;
+  letter-spacing: 0;
+  line-height: 70px;
+  white-space: nowrap;
+}
+
+.home-page .p {
+  position: absolute;
+  width: 1574px;
+  top: 1175px;
+  left: 161px;
+  font-family: "Open Sans-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 22px;
+  text-align: center;
+  letter-spacing: 0.66px;
+  line-height: 35px;
+}
+
+.home-page .overlap-2 {
+  position: absolute;
+  width: 421px;
+  height: 549px;
+  top: 2306px;
+  left: 1278px;
+  background-color: #ffffff;
+  box-shadow: 0px 4px 25px #00000040;
+}
+
+.home-page .text-wrapper-7 {
+  position: absolute;
+  top: 371px;
+  left: 128px;
+  font-family: "Open Sans-Bold", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 28px;
+  letter-spacing: 0;
+  line-height: 70px;
+  white-space: nowrap;
+}
+
+.home-page .group-2 {
+  position: absolute;
+  width: 168px;
+  height: 50px;
+  top: 480px;
+  left: 218px;
+}
+
+.home-page .group-3 {
+  position: absolute;
+  width: 13px;
+  height: 13px;
+  top: 20px;
+  left: 155px;
+  background-image: url(./img/image.png);
+  background-size: cover;
+  background-position: 50% 50%;
+}
+
+.home-page .group-wrapper {
+  position: absolute;
+  width: 154px;
+  height: 50px;
+  top: 0;
+  left: 0;
+}
+
+.home-page .div-wrapper {
+  height: 50px;
+}
+
+.home-page .group-4 {
+  width: 154px;
+  height: 50px;
+}
+
+.home-page .group-5 {
+  position: relative;
+  width: 156px;
+  height: 50px;
+}
+
+.home-page .text-wrapper-8 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  font-family: "Roboto-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 50px;
+  white-space: nowrap;
+}
+
+.home-page .logoprima-removebg {
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  top: 32px;
+  left: 62px;
+  object-fit: cover;
+}
+
+.home-page .vector-wrapper {
+  position: absolute;
+  width: 418px;
+  height: 1px;
+  top: 365px;
+  left: 3px;
+  background-image: url(./img/vector-7.jpg);
+  background-size: 100% 100%;
+}
+
+.home-page .vector {
+  position: absolute;
+  width: 418px;
+  height: 1px;
+  top: 0;
+  left: 0;
+}
+
+.home-page .overlap-3 {
+  position: absolute;
+  width: 421px;
+  height: 549px;
+  top: 2303px;
+  left: 737px;
+  background-color: #ffffff;
+  box-shadow: 0px 4px 25px #00000040;
+}
+
+.home-page .text-wrapper-9 {
+  position: absolute;
+  top: 374px;
+  left: 130px;
+  font-family: "Open Sans-Bold", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 28px;
+  letter-spacing: 0;
+  line-height: 70px;
+  white-space: nowrap;
+}
+
+.home-page .logo-kmhd {
+  position: absolute;
+  width: 296px;
+  height: 295px;
+  top: 41px;
+  left: 63px;
+}
+
+.home-page .group-6 {
+  position: absolute;
+  width: 168px;
+  height: 50px;
+  top: 483px;
+  left: 218px;
+}
+
+.home-page .group-7 {
+  position: absolute;
+  width: 13px;
+  height: 13px;
+  top: 20px;
+  left: 155px;
+  background-image: url(./img/right-1-3.png);
+  background-size: cover;
+  background-position: 50% 50%;
+}
+
+.home-page .img {
+  position: absolute;
+  width: 418px;
+  height: 1px;
+  top: 366px;
+  left: 2px;
+}
+
+.home-page .overlap-4 {
+  position: absolute;
+  width: 950px;
+  height: 274px;
+  top: 1333px;
+  left: 450px;
+}
+
+.home-page .group-8 {
+  position: absolute;
+  width: 950px;
+  height: 140px;
+  top: 134px;
+  left: 0;
+}
+
+.home-page .text-wrapper-10 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  font-family: "Segoe UI-Bold", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 28px;
+  letter-spacing: 0;
+  line-height: 70px;
+  white-space: nowrap;
+}
+
+.home-page .text-wrapper-11 {
+  position: absolute;
+  top: 0;
+  left: 391px;
+  font-family: "Segoe UI-Bold", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 28px;
+  letter-spacing: 0;
+  line-height: 70px;
+  white-space: nowrap;
+}
+
+.home-page .menghindari-bentrok {
+  position: absolute;
+  width: 233px;
+  top: 70px;
+  left: 10px;
+  font-family: "Open Sans-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 22px;
+  text-align: center;
+  letter-spacing: 0.66px;
+  line-height: 35px;
+}
+
+.home-page .meningkatkan {
+  position: absolute;
+  width: 187px;
+  top: 70px;
+  left: 404px;
+  font-family: "Open Sans-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 22px;
+  text-align: center;
+  letter-spacing: 0.66px;
+  line-height: 35px;
+}
+
+.home-page .overlap-group-wrapper {
+  position: absolute;
+  width: 204px;
+  height: 136px;
+  top: 4px;
+  left: 742px;
+}
+
+.home-page .overlap-group-2 {
+  position: relative;
+  width: 200px;
+  height: 136px;
+}
+
+.home-page .menjaga-alur {
+  position: absolute;
+  width: 165px;
+  top: 66px;
+  left: 17px;
+  font-family: "Open Sans-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 22px;
+  text-align: center;
+  letter-spacing: 0.66px;
+  line-height: 35px;
+}
+
+.home-page .group-9 {
+  position: absolute;
+  width: 813px;
+  height: 152px;
+  top: 0;
+  left: 76px;
+}
+
+.home-page .group-10 {
+  position: absolute;
+  width: 827px;
+  height: 359px;
+  top: 237px;
+  left: 111px;
+}
+
+.home-page .overlap-5 {
+  position: absolute;
+  width: 821px;
+  height: 278px;
+  top: 0;
+  left: 0;
+}
+
+.home-page .solusi-cerdas-untuk {
+  position: absolute;
+  top: 68px;
+  left: 0;
+  font-family: "Segoe UI-Bold", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 61px;
+  letter-spacing: 0;
+  line-height: 70px;
+}
+
+.home-page .text-wrapper-12 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  font-family: "Open Sans-Bold", Helvetica;
+  font-weight: 700;
+  color: #575b5e;
+  font-size: 28px;
+  letter-spacing: 0;
+  line-height: 70px;
+  white-space: nowrap;
+}
+
+.home-page .text-wrapper-13 {
+  position: absolute;
+  top: 289px;
+  left: 0;
+  font-family: "Sans Serif Collection-Regular", Helvetica;
+  font-weight: 400;
+  color: #575b5e;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: 70px;
+  white-space: nowrap;
+}
+
+.home-page .overlap-wrapper {
+  position: absolute;
+  width: 98px;
+  height: 56px;
+  top: 625px;
+  left: 111px;
+}
+
+.home-page .overlap-6 {
+  position: relative;
+  width: 96px;
+  height: 56px;
+  background-color: #135142;
+  border-radius: 7px;
+}
+
+.home-page .text-wrapper-14 {
+  position: absolute;
+  top: 15px;
+  left: 16px;
+  font-family: "Sans Serif Collection-Regular", Helvetica;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: 25px;
+  white-space: nowrap;
+}
+
+.home-page .overlap-7 {
+  position: absolute;
+  width: 421px;
+  height: 549px;
+  top: 3071px;
+  left: 195px;
+  background-color: #ffffff;
+  box-shadow: 0px 4px 25px #00000040;
+}
+
+.home-page .ukm-fokus {
+  position: absolute;
+  width: 312px;
+  height: 300px;
+  top: 36px;
+  left: 51px;
+}
+
+.home-page .group-11 {
+  position: absolute;
+  width: 13px;
+  height: 13px;
+  top: 20px;
+  left: 155px;
+  background-image: url(./img/right-1-5.png);
+  background-size: cover;
+  background-position: 50% 50%;
+}
+
+.home-page .UKM-FOCUS {
+  position: absolute;
+  width: 162px;
+  height: 21px;
+  top: 401px;
+  left: 128px;
+}
+
+.home-page .vector-2 {
+  position: absolute;
+  width: 418px;
+  height: 1px;
+  top: 366px;
+  left: 0;
+}
+
+.home-page .overlap-8 {
+  position: absolute;
+  width: 421px;
+  height: 549px;
+  top: 3071px;
+  left: 734px;
+  background-color: #ffffff;
+  box-shadow: 0px 4px 25px #00000040;
+}
+
+.home-page .marching-band-unram {
+  position: absolute;
+  width: 301px;
+  height: 300px;
+  top: 39px;
+  left: 61px;
+  object-fit: cover;
+}
+
+.home-page .group-12 {
+  position: absolute;
+  width: 168px;
+  height: 50px;
+  top: 478px;
+  left: 214px;
+}
+
+.home-page .group-13 {
+  position: absolute;
+  width: 13px;
+  height: 13px;
+  top: 20px;
+  left: 155px;
+  background-image: url(./img/right-1-4.png);
+  background-size: cover;
+  background-position: 50% 50%;
+}
+
+.home-page .UKM-MARCHING-BAND {
+  position: absolute;
+  width: 314px;
+  height: 21px;
+  top: 401px;
+  left: 53px;
+}
+
+.home-page .overlap-9 {
+  position: absolute;
+  width: 421px;
+  height: 549px;
+  top: 3071px;
+  left: 1283px;
+  background-color: #ffffff;
+  box-shadow: 0px 4px 25px #00000040;
+}
+
+.home-page .graplala-unrram {
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  top: 38px;
+  left: 61px;
+}
+
+.home-page .group-14 {
+  position: absolute;
+  width: 168px;
+  height: 50px;
+  top: 473px;
+  left: 220px;
+}
+
+.home-page .group-15 {
+  position: absolute;
+  width: 13px;
+  height: 13px;
+  top: 20px;
+  left: 155px;
+  background-image: url(./img/right-1-2.png);
+  background-size: cover;
+  background-position: 50% 50%;
+}
+
+.home-page .UKM-GRAPALA-RINJANI {
+  position: absolute;
+  width: 317px;
+  height: 26px;
+  top: 401px;
+  left: 52px;
+}
+
+.home-page .img-wrapper {
+  position: absolute;
+  width: 418px;
+  height: 1px;
+  top: 364px;
+  left: 3px;
+  background-image: url(./img/vector-8.jpg);
+  background-size: 100% 100%;
+}
+
+.home-page .overlap-10 {
+  position: absolute;
+  width: 421px;
+  height: 549px;
+  top: 2303px;
+  left: 196px;
+}
+
+.home-page .group-16 {
+  position: absolute;
+  width: 168px;
+  height: 50px;
+  top: 483px;
+  left: 217px;
+}
+
+.home-page .group-17 {
+  position: absolute;
+  width: 13px;
+  height: 13px;
+  top: 20px;
+  left: 155px;
+  background-image: url(./img/right-1.png);
+  background-size: cover;
+  background-position: 50% 50%;
+}
+
+.home-page .logo-senbud-wrapper {
+  position: absolute;
+  width: 421px;
+  height: 549px;
+  top: 0;
+  left: 0;
+  background-color: #ffffff;
+  box-shadow: 0px 4px 25px #00000040;
+}
+
+.home-page .logo-senbud {
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  top: 32px;
+  left: 52px;
+}
+
+.home-page .UKMU-SENI-DAN-BUDAYA {
+  position: absolute;
+  width: 350px;
+  height: 21px;
+  top: 394px;
+  left: 38px;
+}
+
+.home-page .vector-3 {
+  position: absolute;
+  width: 418px;
+  height: 1px;
+  top: 364px;
+  left: 3px;
+}
+
+.home-page .vector-4 {
+  position: absolute;
+  width: 1894px;
+  height: 3px;
+  top: 992px;
+  left: 0;
+}
+
+.home-page .vector-5 {
+  position: absolute;
+  width: 1894px;
+  height: 3px;
+  top: 1980px;
+  left: 0;
+}
+
+.home-page .vector-6 {
+  position: absolute;
+  width: 1894px;
+  height: 3px;
+  top: 2982px;
+  left: 0;
+}
+
+.home-page .right {
+  position: absolute;
+  width: 64px;
+  height: 64px;
+  top: 3620px;
+  left: 1801px;
+  object-fit: cover;
+}
+
+.home-page .overlap-11 {
+  position: absolute;
+  width: 1895px;
+  height: 277px;
+  top: 3702px;
+  left: 0;
+}
+
+.home-page .group-18 {
+  position: absolute;
+  width: 1895px;
+  height: 273px;
+  top: 0;
+  left: 0;
+}
+
+.home-page .group-19 {
+  position: absolute;
+  width: 1895px;
+  height: 323px;
+  top: -46px;
+  left: 0;
+}
+
+.home-page .group-20 {
+  position: absolute;
+  width: 1895px;
+  height: 74px;
+  top: 203px;
+  left: 0;
+}
+
+.home-page .group-21 {
+  position: absolute;
+  width: 1895px;
+  height: 120px;
+  top: -46px;
+  left: 0;
+}
+
+.home-page .CONTACT {
+  position: absolute;
+  width: 136px;
+  height: 21px;
+  top: 45px;
+  left: 880px;
+}
+
+.home-page .group-22 {
+  position: absolute;
+  width: 480px;
+  height: 50px;
+  top: 120px;
+  left: 705px;
+}
+
+.home-page .group-23 {
+  position: absolute;
+  width: 350px;
+  height: 50px;
+  top: 120px;
+  left: 705px;
+}
+
+.home-page .overlap-12 {
+  position: absolute;
+  width: 1894px;
+  height: 2px;
+  top: -1894px;
+  left: -5487px;
+  background-image: url(./img/vector-38.jpg);
+  background-size: 100% 100%;
+}
+
+.home-page .vector-7 {
+  position: absolute;
+  width: 1894px;
+  height: 2px;
+  top: 0;
+  left: 0;
+}
+
+.home-page .vector-8 {
+  position: absolute;
+  width: 1894px;
+  height: 2px;
+  top: -899px;
+  left: -5487px;
+}
+/* Insert original CSS code here */
+
+/* Global Styles */
+body {
+  font-family: "Open Sans", sans-serif;
+  line-height: 1.6;
+  color: #000000;
+}
+
+.main-header {
+  background-color: #ffffff;
+  box-shadow: 0px 4px 50px #00000040;
+  padding: 1rem 0;
+}
+
+.main-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.logo h1 {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 700;
+  font-style: italic;
+  color: #135142;
+  font-size: 2rem;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+}
+
+.nav-links li {
+  margin-left: 2rem;
+}
+
+.nav-links a {
+  color: #595959;
+  font-size: 1.2rem;
+  text-decoration: none;
+}
+
+/* Hero Section */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 4rem auto;
+  padding: 0 1rem;
+}
+
+.hero-content {
+  flex: 1;
+}
+
+.hero-content h2 {
+  font-weight: 700;
+  color: #575b5e;
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.hero-content h1 {
+  font-weight: 700;
+  font-size: 3rem;
+  line-height: 1.2;
+  margin-bottom: 1rem;
+}
+
+.hero-content p {
+  font-size: 1.2rem;
+  color: #575b5e;
+  margin-bottom: 2rem;
+}
+
+.cta-button {
+  display: inline-block;
+  background-color: #135142;
+  color: #ffffff;
+  padding: 0.8rem 2rem;
+  border-radius: 7px;
+  text-decoration: none;
+  font-size: 1.2rem;
+}
+
+.hero-image {
+  flex: 1;
+  text-align: right;
+}
+
+.hero-image img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* About Section */
+.about {
+  max-width: 1200px;
+  margin: 4rem auto;
+  padding: 0 1rem;
+  text-align: center;
+}
+
+.about h2 {
+  font-weight: 700;
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+}
+
+.about p {
+  font-size: 1.2rem;
+  margin-bottom: 3rem;
+}
+
+.features {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 3rem;
+}
+
+.feature {
+  flex: 1;
+  margin: 0 1rem;
+}
+
+.feature h3 {
+  font-weight: 700;
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.feature p {
+  font-size: 1.1rem;
+}
+
+/* UKM List Section */
+.ukm-list {
+  max-width: 1200px;
+  margin: 4rem auto;
+  padding: 0 1rem;
+}
+
+.ukm-list h2 {
+  font-weight: 700;
+  font-size: 2.5rem;
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.ukm-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.ukm-card {
+  background-color: #ffffff;
+  box-shadow: 0px 4px 25px #00000040;
+  padding: 2rem;
+  text-align: center;
+  border-radius: 10px;
+}
+
+.ukm-card img {
+  max-width: 200px;
+  height: auto;
+  margin-bottom: 1rem;
+}
+
+.ukm-card h3 {
+  font-weight: 700;
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+}
+
+.more-info {
+  display: inline-block;
+  color: #000000;
+  text-decoration: none;
+  font-size: 1rem;
+  margin-top: 1rem;
+}
+
+/* Footer */
+footer {
+  background-color: #135142;
+  color: #ffffff;
+  padding: 2rem 0;
+  text-align: center;
+}
+
+footer h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.contact-info {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+
+.contact-info a {
+  color: #ffffff;
+  text-decoration: none;
+  margin: 0 1rem;
+}
+
+footer p {
+  font-size: 0.9rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-image {
+    margin-top: 2rem;
+  }
+
+  .features {
+    flex-direction: column;
+  }
+
+  .feature {
+    margin-bottom: 2rem;
+  }
+}

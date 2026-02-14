@@ -1,0 +1,274 @@
+.dashboard-admin {
+  background-color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  min-height: 100%;
+  font-family: 'Roboto', sans-serif;
+}
+
+.dashboard-admin .header {
+  width: 100%;
+  padding: 1rem 2rem;
+  background-color: #fff;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.dashboard-admin .header .info {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.dashboard-admin .header .info img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+}
+
+.dashboard-admin .header .info .greeting {
+  display: flex;
+  flex-direction: column;
+}
+
+.dashboard-admin .header .info .greeting h1 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.dashboard-admin .header .info .greeting p {
+  margin: 0;
+  font-size: 1rem;
+  color: #555;
+}
+
+.dashboard-admin .logout-btn {
+  width: 40px;
+  height: 40px;
+}
+
+.dashboard-admin .main-content {
+  max-width: 1200px;
+  width: 100%;
+  padding: 2rem 1rem;
+  flex: 1;
+}
+
+.dashboard-admin h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.dashboard-admin .features {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  gap: 2rem;
+}
+
+.feature-card {
+  background-color: #f7f7f7;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  width: 250px;
+  text-align: center;
+  padding: 1rem;
+  transition: transform 0.2s ease;
+}
+
+.feature-card:hover {
+  transform: scale(1.05);
+}
+
+.feature-card img {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+  margin-bottom: 1rem;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.feature-card h3 {
+  margin-top: 1rem;
+  font-size: 1.2rem;
+}
+
+.footer {
+  background-color: #135142;
+  color: white;
+  text-align: center;
+  padding: 1rem 0;
+  font-size: 14px;
+  margin-top: 2rem;
+  width: 100%;
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem; /* bisa diubah sesuai kebutuhan, misalnya 8px, 16px, dst */
+    margin-right: 1rem; /* beri jarak dari sisi kanan halaman */
+}
+
+.header-actions .icon-btn img {
+    width: 40px;
+    height: 40px;
+    transition: transform 0.2s ease;
+}
+
+.header-actions .icon-btn img:hover {
+    transform: scale(1.1);
+}
+
+.admin-table {
+    width: 90%;
+    margin: 2rem auto;
+    border-collapse: collapse;
+}
+
+.admin-table th, .admin-table td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: center;
+}
+
+.admin-table th {
+    background-color: #135142;
+    color: white;
+}
+
+.tambah-btn {
+    background-color: #135142;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-weight: bold;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 100;
+    left: 0; top: 0;
+    width: 100%; height: 100%;
+    background: rgba(0, 0, 0, 0.4);
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background: white;
+    padding: 2rem;
+    border-radius: 10px;
+    width: 400px;
+    position: relative;
+}
+
+.modal-content input {
+    width: 100%;
+    padding: 10px;
+    margin: 0.5rem 0;
+}
+
+.modal-content button {
+    width: 100%;
+    padding: 10px;
+    background-color: #135142;
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    margin-top: 1rem;
+}
+
+.modal .close {
+    position: absolute;
+    top: 8px;
+    right: 12px;
+    font-size: 22px;
+    font-weight: bold;
+    color: red;
+    cursor: pointer;
+}
+
+.action-buttons {
+    margin: 2rem 5%;
+    display: flex;
+    justify-content: flex-start;
+    gap: 1rem;
+}
+
+.btn-gray {
+    background-color: gray;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-weight: bold;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.btn-gray:hover {
+    background-color: #444;
+}
+
+textarea {
+    width: 100%;
+    padding: 1rem;
+    font-size: 1rem;
+}
+
+table {
+    border-collapse: collapse;
+    margin-top: 2rem;
+}
+
+table th, table td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+}
+
+table th {
+    background-color: #135142;
+    color: white;
+}
+
+form[action*="edit"] input[type="text"] {
+    width: 70%;
+    padding: 5px;
+}
+
+form[action*="edit"] button {
+    padding: 5px 10px;
+    margin-left: 5px;
+    background-color: #135142;
+    color: white;
+    border: none;
+    border-radius: 4px;
+}
+
+a.hapus-link {
+    color: red;
+    font-weight: bold;
+    margin-left: 10px;
+}
+
+.main-content h2 {
+    margin-top: 2rem;
+}

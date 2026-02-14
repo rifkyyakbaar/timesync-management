@@ -1,0 +1,642 @@
+/* --- Dashboard Pengurus Specific Styles --- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}   
+
+body, html {
+  max-width: 100vw;
+  overflow-x: hidden;
+  font-family: 'Open Sans', sans-serif;
+  background-color: #f0f2f5;
+}
+
+.dashboard-pengurus {
+   background-color: #ffffff;
+    display: flex;
+    flex-direction: column; /* Mengatur item-item di dalam vertikal */
+    align-items: center; /* Memusatkan konten secara horizontal */
+    width: 100%;
+    min-height: 100vh; /* Pastikan tinggi minimal halaman adalah tinggi viewport */
+    box-sizing: border-box; /* Pastikan padding dan border termasuk dalam lebar/tinggi */
+
+}
+
+/* Header (tetap sama) */
+.header {
+    width: 100%;
+    padding: 1.5rem 2.5rem;
+    background-color: #ffffff;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.header .info {
+    display: flex;
+    align-items: center;
+    gap: 1.2rem;
+}
+
+.header .info img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #135142;
+}
+
+.header .info .greeting h1 {
+    margin: 0;
+    font-size: 1.5rem;
+    color: #135142;
+    font-family: 'Open Sans', sans-serif;
+    font-weight: 700;
+}
+
+.header .info .greeting p {
+    margin: 0;
+    font-size: 1rem;
+    color: #666;
+}
+
+.logout-btn { /*LOGOUT DI UPLOAD JADWAL*/
+  background-color: #ffffff;
+  color: white;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  white-space: nowrap;
+  max-width: 100%;
+}
+
+
+.header .logout-btn:hover {
+    transform: scale(1.1);
+    background-color: rgba(215, 164, 22, 0.1);
+}
+
+/* Main Content untuk Dashboard */
+.main-content {
+    flex-grow: 1;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* MEMUSATKAN KONTEN UTAMA SECARA HORIZONTAL */
+    gap: 40px;
+}
+
+/* Feature Cards Section */
+.features-section {
+    width: 100%;
+    max-width: 960px; /* Diperbesar sedikit untuk 3 kolom */
+    /* display: flex; Ini tidak diperlukan lagi karena .features sudah grid */
+    /* justify-content: center; */ /* Ini tidak diperlukan lagi */
+}
+
+.features {
+    display: grid;
+    /* Ini penting: 3 kolom dengan lebar yang sama, dan ada minmax untuk responsivitas */
+    grid-template-columns: repeat(4, 1fr);
+    /* grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); */ /* Ganti ini */
+    gap: 25px;
+    width: 100%;
+    box-sizing: border-box;
+    justify-content: center; /* Untuk memusatkan jika ada sisa ruang */
+}
+
+
+.feature-card {
+    background-color: #fff;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    padding: 25px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feature-card a {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+.feature-card img {
+    width: 80px;
+    height: 80px;
+    margin-bottom: 15px;
+    object-fit: contain;
+}
+
+.feature-card h3 {
+    font-size: 1.3rem;
+    color: #135142;
+    font-family: 'Open Sans', sans-serif;
+    font-weight: 700;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* fitur dashboard*/
+.feature-card img {
+    width: 250px;          /* Ganti ukurannya sesuai keinginan, misal 120px */
+    height: 150px;
+    object-fit: cover;     /* Biar gambar tetap rapi dan terisi */
+    margin-bottom: 10px;
+    z-index: 1;            /* Supaya tampil di atas background ::before */
+    position: relative;
+    border-radius: 3px;    /* Opsional: biar sudutnya melengkung */
+}
+
+
+
+/* --- BAGIAN KALENDER KEGIATAN MENDATANG DI DASHBOARD --- */
+.calendar-section {
+    width: 100%;
+    max-width: 960px; /* Sesuaikan dengan lebar .features-section */
+    padding: 25px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.calendar-section h2 {
+    margin-bottom: 25px;
+    color: #135142;
+    font-family: 'Open Sans', sans-serif;
+    font-weight: 700;
+    font-size: 2rem;
+}
+
+.calendar-table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.calendar-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    font-family: 'Roboto', sans-serif;
+    min-width: 400px;
+}
+
+.calendar-table th,
+.calendar-table td {
+    border: 1px solid #e0e0e0;
+    padding: 12px 15px;
+    text-align: left;
+    color: #444;
+}
+
+.calendar-table th {
+    background-color: #eaf4e9;
+    font-weight: bold;
+    color: #135142;
+    text-transform: uppercase;
+    font-size: 0.9em;
+}
+
+.calendar-table tr:nth-child(even) {
+    background-color: #f7fcf7;
+}
+
+.calendar-table tr:hover {
+    background-color: #e0f2e0;
+}
+
+.no-schedule-message {
+    text-align: center;
+    color: #777;
+    font-style: italic;
+    margin: 20px 0;
+    font-size: 1rem;
+}
+
+/* Footer (tetap sama) */
+.footer {
+    width: 100%;
+    padding: 20px;
+    background-color:#135142;
+;
+    color: #fff;
+    text-align: center;
+    margin-top: auto;
+    font-size: 0.9em;
+}
+
+/* Footer */
+.footer {
+    width: 100%;
+    padding: 20px;
+    background-color:#135142;
+    color: #fff;
+    text-align: center;
+    margin-top: auto;
+    font-size: 0.9em;
+}
+
+
+
+
+
+
+/* UPLAOD JADWAL */
+/* UPLAOD JADWAL */
+/* UPLAOD JADWAL */
+
+/* Styling umum untuk elemen utama */
+body {
+    margin: 0;
+    font-family: 'Roboto', sans-serif; /* Pastikan font Roboto diimport atau gunakan fallback */
+    background-color: #f0f2f5; /* Warna latar belakang halaman */
+}
+
+.uploadJadwal {
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: column; /* Mengatur item-item di dalam vertikal */
+    align-items: center; /* Memusatkan konten secara horizontal */
+    width: 100%;
+    min-height: 100vh; /* Pastikan tinggi minimal halaman adalah tinggi viewport */
+    box-sizing: border-box; /* Pastikan padding dan border termasuk dalam lebar/tinggi */
+}
+
+/* Header Section */
+.header {
+    width: 100%;
+    padding: 1.5rem 2.5rem; /* Padding lebih responsif dengan rem */
+    background-color: #ffffff;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); /* Shadow yang lebih halus */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky; /* Tetap di atas saat di-scroll */
+    top: 0;
+    z-index: 1000;
+}
+
+.header .info {
+    display: flex;
+    align-items: center;
+    gap: 1.2rem; /* Jarak antar elemen info */
+}
+
+.header .info img { /* Gambar Profil */
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #135142; /* Border warna TIMESYNC */
+}
+
+.header .info .greeting {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.header .info .greeting h1 {
+    margin: 0;
+    font-size: 1.5rem; /* Ukuran font lebih responsif */
+    color: #135142; /* Warna TIMESYNC */
+    font-family: 'Open Sans', sans-serif;
+    font-weight: 700;
+}
+
+.header .info .greeting p {
+    margin: 0;
+    font-size: 1rem; /* Ukuran font lebih responsif */
+    color: #666;
+}
+
+.header .logout-btn {
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+    padding: 5px; /* Sedikit padding agar area klik lebih nyaman */
+    border-radius: 8px; /* Sudut sedikit melengkung */
+}
+
+.header .logout-btn:hover {
+    transform: scale(1.1);
+    background-color: rgba(19, 81, 66, 0.1); /* Latar belakang transparan saat hover */
+}
+
+
+/*TABEL UPLAOD JADWAL*/
+
+/* Main Content Section */
+.main-content {
+    flex-grow: 1; /* Mengisi ruang yang tersedia antara header dan footer */
+    width: 100%;
+    max-width: 900px; /* Batasi lebar maksimum konten utama */
+    padding: 40px 20px;
+    margin: 50px 0; /* Jarak atas dan bawah dari elemen lain */
+    background-color: #135142;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    box-sizing: border-box;
+}
+
+.form-section {
+    padding: 20px;
+}
+
+.form-section h2 {
+    color: #ffffff; /* Warna hijau TIMESYNC */
+    font-family: "Open Sans-Bold", Helvetica;
+    font-size: 40px; /* Ukuran judul lebih besar */
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.form-section form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px; /* Jarak antar elemen form */
+}
+
+.form-section label {
+    font-family: "Roboto-Bold", Helvetica;
+    font-size: 20px;
+    color: #ffffff;
+    margin-bottom: 5px;
+    display: block; /* Agar label berada di baris sendiri */
+}
+
+.form-section input[type="date"],
+.form-section textarea,
+.form-section input[type="file"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-family: "Roboto-Regular", Helvetica;
+    font-size: 17px;
+    box-sizing: border-box; /* Penting agar padding tidak menambah lebar total */
+}
+
+.form-section textarea {
+    resize: vertical; /* Izinkan user mengubah tinggi textarea */
+    min-height: 120px;
+}
+
+.form-section button[type="submit"] {
+    background-color: #fff9f9;
+    color: #135142;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 8px;
+    font-family: "Roboto-Bold", Helvetica;
+    font-size: 20px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease-in-out;
+    align-self: center; /* Pusatkan tombol */
+    width: 60%; /* Lebar tombol */
+    max-width: 300px; /* Batasi lebar tombol */
+    margin-top: 20px;
+}
+
+
+
+
+
+
+
+/*KELOLA KALENDER KEGIATAN*/
+/*KELOLA KALENDER KEGIATAN*/
+/*KELOLA KALENDER KEGIATAN*/
+/*KELOLA KALENDER KEGIATAN*/
+/*KELOLA KALENDER KEGIATAN*/
+/*KELOLA KALENDER KEGIATAN*/
+
+/* Reset dasar */
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+/* Bungkus seluruh halaman */
+.wrapper {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Bagian utama halaman */
+.kelolaKalender-page {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Konten utama */
+.main-content-kalender {
+    flex: 1;
+    padding: 50px;
+}
+
+/* Footer agar selalu di bawah */
+.footer {
+    background-color: #135142;
+    color: white;
+    height: 74px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0px -4px 50px rgba(0, 0, 0, 0.25);
+    font-size: 14px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*KELOLA NOTIFIKASI*/
+/*KELOLA NOTIFIKASI*/
+/*KELOLA NOTIFIKASI*/
+/*KELOLA NOTIFIKASI*/
+/*KELOLA NOTIFIKASI*/
+/*KELOLA NOTIFIKASI*/
+/*KELOLA NOTIFIKASI*/
+       /* Layout dasar */
+body, html {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f5f7fa;
+}
+
+/* Wrapper utama */
+.dashboard-pengurus {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Header */
+.header {
+    width: 100%;
+    padding: 1.5rem 2rem;
+    background-color: #ffffff;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header .info {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.header .info img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #135142;
+}
+
+.header .info .greeting h1 {
+    margin: 0;
+    font-size: 1.4rem;
+    color: #135142;
+    font-weight: bold;
+}
+
+.header .info .greeting p {
+    margin: 0;
+    font-size: 1rem;
+    color: #444;
+}
+
+/* MAIN CONTENT */
+
+.main-content h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.main-content form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.main-content textarea {
+    width: 80%;
+    height: 200px;
+    padding: 1rem;
+    font-size: 1rem;
+    resize: vertical; /* Biar bisa discroll jika ngetik banyak */
+}
+
+/* Form Section */
+h2 {
+    color: #135142;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.form-container {
+    display: flex;
+    justify-content: center;
+}
+
+.form-container form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 500%;
+    max-width: 700px;
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Textarea Notifikasi */
+textarea {
+    width: 100%;
+    height: 180px;
+    padding: 1rem;
+    font-size: 1rem;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    resize: none;
+    margin-bottom: 1rem;
+}
+
+/* Tombol Kirim */
+.tambah-btn {
+    background-color: #135142;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.tambah-btn:hover {
+    background-color: #0f3e34;
+}
+
+/* Table Section */
+table {
+    border-collapse: collapse;
+    width: 100%;
+    background-color: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+table th, table td {
+    padding: 14px 18px;
+    border-bottom: 1px solid #eee;
+    text-align: left;
+}
+
+table th {
+    background-color: #135142;
+    color: white;
+    font-weight: 600;
+}
+
+table tr:hover {
+    background-color: #f9f9f9;
+}
+
+
+
